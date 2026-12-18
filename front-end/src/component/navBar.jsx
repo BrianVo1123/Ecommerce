@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 
-const SHOP_NAME = "Your Shop Name"; // swap in the real name
+const SHOP_NAME = "Boba Oasis";
 
 const pageLinks = [
   { to: "/menu", label: "Menu" },
@@ -83,8 +83,7 @@ const NavBar = () => {
               <NavLink
                 to={to}
                 className={({ isActive }) =>
-                  `relative block rounded-full px-4 py-2 text-sm font-medium transition-colors motion-reduce:transition-none ${focusRing} ${
-                    isActive ? "text-white" : "text-[#D9CCEB] hover:text-white"
+                  `relative block rounded-full px-4 py-2 text-sm font-medium transition-colors motion-reduce:transition-none ${focusRing} ${isActive ? "text-white" : "text-[#D9CCEB] hover:text-white"
                   }`
                 }
               >
@@ -139,11 +138,10 @@ const NavBar = () => {
 
             <div
               role="menu"
-              className={`absolute right-0 mt-3 w-56 origin-top-right rounded-2xl bg-[#F6F0FB] p-2 shadow-xl ring-1 ring-[#3A2559]/10 transition duration-150 motion-reduce:transition-none ${
-                isOpen
-                  ? "scale-100 opacity-100"
-                  : "pointer-events-none scale-95 opacity-0"
-              }`}
+              className={`absolute right-0 mt-3 w-56 origin-top-right rounded-2xl bg-[#F6F0FB] p-2 shadow-xl ring-1 ring-[#3A2559]/10 transition duration-150 motion-reduce:transition-none ${isOpen
+                ? "scale-100 opacity-100"
+                : "pointer-events-none scale-95 opacity-0"
+                }`}
             >
               {/* Page links collapse into the menu on small screens */}
               <div className="md:hidden">

@@ -1,8 +1,9 @@
 import React from 'react'
+import Card from '../component/card'
 
 const menu = () => {
   return (
-    <div>menu</div>
+    <Card />
   )
 }
 
